@@ -1,6 +1,6 @@
 # freeCodeCamp's static assets
 
-> ### static assets for use with projects, curriculum and other places on internet
+This document covers how to contribute to the static assets in `build/` and how they reach the CDN. Projects, the curriculum and other sites use these assets.
 
 ## Contributing
 
@@ -10,12 +10,6 @@ You can report bugs and request features on [freeCodeCamp.org's main repository]
 
 ### Developing and making pull requests
 
-The [build](/build) directory gets deployed and is made available at the root of the top-level domain.
+The `build/` directory syncs to the R2 bucket `cdn-0` on each push to `main` (`.github/workflows/sync-to-cdn.yml`). A file at `build/<path>` is served at `https://cdn.freecodecamp.org/<path>`.
 
-Examples:
-
-- `/build/ => https://cdn.freecodecamp.org/`
-
-- `/build/asset/camperbot.jpg => https://cdn.freecodecamp.org/asset/camperbot.jpg`
-
-Your pull-request should be made to the build directory and should already have pre-compiled, compressed and minified assets as needed.
+Make your pull request to the `build/` directory. Include assets that are already compiled, compressed and minified as needed.

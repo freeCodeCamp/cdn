@@ -1,1 +1,1 @@
-Files for HTML crash course: https://youtu.be/916GWv2Qs08
+This directory holds the files for the HTML crash course. Course video: https://youtu.be/916GWv2Qs08
